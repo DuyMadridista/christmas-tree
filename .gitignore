@@ -1,0 +1,9 @@
+node_modules/
+.DS_Store
+*.log
+.env
+created_users.csv
+clerk_tokens.csv
+dump.sql
+assets/
+a/
